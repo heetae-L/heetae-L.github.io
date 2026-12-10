@@ -32,11 +32,8 @@
 
 ## OnSlope Privacy Policy
 
-- 공개 URL: [OnSlope 개인정보처리방침 / Privacy Policy](https://heetae-l.github.io/onslope/privacy/).
-- 정본: [public/onslope/privacy/index.html](public/onslope/privacy/index.html). KO/EN 독립 HTML이며 Duo Flex 방침의 자체 포함 스타일을 재사용한다. GA4·Telegram 방문 알림·광고·외부 리소스를 로드하지 않는다.
-- 적용 대상: `slope_now` main `00e9803` 기준 Android Resorts·설정, 원격 카탈로그/사진 metadata URL 미설정 배포. GPS 활동 기록·지도·회원/동기화·광고·결제는 대상 밖이며 공개 제공 전에 방침·고지·스토어 신고를 갱신한다.
-- 2026-10-18 운영자 확인: 최종 표시 이름 OnSlope, 시행일은 게시일, 문의는 답변/문제 해결에 필요한 동안 보관 후 삭제. 저장소명·앱 코드/ID·기존 초안 브랜치는 변경하지 않는다. 공개 운영자/문의처는 정책 페이지에서 관리한다.
-- `main` push로 기존 Pages workflow가 배포한다. 최종 앱/AAB 및 앱 내·Play Console URL 연결은 별도 확인이 필요하다.
+- 한국어·영어 방침은 [Firebase Hosting](https://baejjange-apps.web.app/onslope/privacy/)에서 관리한다.
+- 구버전 앱의 [기존 주소](https://heetae-l.github.io/onslope/privacy/)는 [이동 페이지](public/onslope/privacy/index.html)로 유지한다. 언어와 방침 내 섹션을 보존하며 방문 분석이나 광고를 추가하지 않는다.
 
 ## Portfolio Files
 
