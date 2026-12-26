@@ -32,14 +32,18 @@ const scopeLine = project.meta.scope.join(" · ");
 ---
 
 {project.cardOnly ? (
-  <div class="soft-card-flat flex flex-wrap items-center justify-between gap-x-5 gap-y-2 rounded-2xl p-5">
-    <div class="flex min-w-0 items-center gap-4 sm:gap-5">
+  <div class="soft-card-flat flex flex-wrap items-center justify-between gap-x-5 gap-y-3 rounded-2xl p-5">
+    <div class="flex min-w-0 flex-1 basis-80 items-start gap-4 sm:items-center sm:gap-5">
       {project.iconSrc ? (
         <img src={project.iconSrc} alt="" width="56" height="56" class="h-14 w-14 shrink-0 rounded-[13px]" loading="lazy" decoding="async" />
       ) : (
         <IconBadge name={project.icon} tone={tone as "blue" | "green" | "purple" | "orange"} size="lg" />
       )}
-      <h3 class="text-base font-extrabold leading-snug text-ink-950 sm:text-lg">{project.title}</h3>
+      <div class="min-w-0">
+        <h3 class="text-base font-extrabold leading-snug text-ink-950 sm:text-lg">{project.title}</h3>
+        {project.subtitle && <p class="mt-1 break-keep text-sm font-semibold leading-5 text-ink-600">{project.subtitle}</p>}
+        {project.summary && <p class="mt-1 break-keep text-xs font-medium leading-5 text-ink-500">{project.summary}</p>}
+      </div>
     </div>
     <div class="flex w-56 max-w-full items-center">
       {storeLinks.map(({ badge, href, value }) => badge && (
