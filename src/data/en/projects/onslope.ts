@@ -9,7 +9,7 @@ export const onslope: ProjectData = {
   cardOnly: true,
   categories: ["development"],
   subtitle: "Ski resort discovery, maps, and forecasts",
-  summary: "In development · GPS tracking, run stats, and route replay",
+  summary: "Record · GPS tracking, run stats, and route replay",
   meta: { sourceType: "Personal Project", scope: [] },
   tags: [],
   links: [
