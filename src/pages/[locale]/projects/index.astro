@@ -42,7 +42,7 @@ const inactiveFilterClasses = "border-line-200 bg-white text-ink-600 hover:borde
         {
           t.projects.items.map((project) => (
             <div data-project-card data-categories={project.categories.join(" ")} data-personal={project.personal ? "true" : undefined}>
-              <ProjectCard project={project} href={withLocale(locale, `/projects/${project.slug}`)} variant="wide" />
+              <ProjectCard project={project} href={withLocale(locale, `/projects/${project.slug}`)} variant="wide" showStoreBadge={project.cardOnly} />
             </div>
           ))
         }

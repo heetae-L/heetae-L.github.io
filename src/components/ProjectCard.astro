@@ -12,7 +12,8 @@ interface Props {
 }
 
 const { project, href, variant = "compact", label = "Details", showStoreBadge = false } = Astro.props;
-const storeLink = showStoreBadge ? project.links?.find((link) => link.badge) : undefined;
+const storeLinks = showStoreBadge ? project.links?.filter((link) => link.badge) ?? [] : [];
+const [storeLink] = storeLinks;
 const CardTag = storeLink ? "div" : "a";
 const ContentTag = storeLink ? "a" : "div";
 
@@ -30,6 +31,25 @@ const metaLine = [project.meta.sourceType, project.meta.company, project.meta.pe
 const scopeLine = project.meta.scope.join(" · ");
 ---
 
+{project.cardOnly ? (
+  <div class="soft-card-flat flex flex-wrap items-center justify-between gap-x-5 gap-y-2 rounded-2xl p-5">
+    <div class="flex min-w-0 items-center gap-4 sm:gap-5">
+      {project.iconSrc ? (
+        <img src={project.iconSrc} alt="" width="56" height="56" class="h-14 w-14 shrink-0 rounded-[13px]" loading="lazy" decoding="async" />
+      ) : (
+        <IconBadge name={project.icon} tone={tone as "blue" | "green" | "purple" | "orange"} size="lg" />
+      )}
+      <h3 class="text-base font-extrabold leading-snug text-ink-950 sm:text-lg">{project.title}</h3>
+    </div>
+    <div class="flex w-56 max-w-full items-center">
+      {storeLinks.map(({ badge, href, value }) => badge && (
+        <a href={href} class="block min-w-0 flex-1 rounded-lg first:flex-[1.28] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-accent" target="_blank" rel="noopener noreferrer">
+          <img src={badge.src} alt={value} width={badge.width} height={badge.height} class="block h-auto w-full" loading="lazy" decoding="async" />
+        </a>
+      ))}
+    </div>
+  </div>
+) : (
 <CardTag
   href={storeLink ? undefined : href}
   class:list={[
@@ -95,3 +115,4 @@ const scopeLine = project.meta.scope.join(" · ");
     )
   }
 </CardTag>
+)}

@@ -111,6 +111,7 @@ export interface ProjectData {
   slug: string;
   categories: ProjectCategoryKey[];
   icon: string;
+  iconSrc?: string;
   title: string;
   summary: string;
   meta: ProjectMetaData;
@@ -119,6 +120,7 @@ export interface ProjectData {
   featured?: boolean;
   homeOrder?: number;
   personal?: boolean;
+  cardOnly?: boolean;
   overview?: string;
   problem?: string;
   role?: string[];

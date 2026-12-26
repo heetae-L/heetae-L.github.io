@@ -3,6 +3,7 @@ import { aiDlcKnowledgeWorkflow } from "./ai-dlc-knowledge-workflow";
 import { benepiaServiceOperations } from "./benepia-service-operations";
 import { duoFlex } from "./duo-flex";
 import { ktoHyugashopQualityReporting } from "./kto-hyugashop-quality-reporting";
+import { onslope } from "./onslope";
 import { partnerOrderProductIntegration } from "./partner-order-product-integration";
 import { travelAiQaApi } from "./travel-ai-qa-api";
 
@@ -25,6 +26,7 @@ export const projects: ProjectsData = {
     aiDlcKnowledgeWorkflow,
     ktoHyugashopQualityReporting,
     benepiaServiceOperations,
+    onslope,
     duoFlex
   ]
 };
